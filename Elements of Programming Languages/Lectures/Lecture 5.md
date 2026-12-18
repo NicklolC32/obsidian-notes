@@ -1,0 +1,48 @@
+date: 18-12-2026
+time: 17:30
+topic: Functions and Recursion
+tags: #functions #recursion #typechecking #evaluation 
+
+# Named Functions
+![[Pasted image 20261218173358.png]]
+- define a function f that takes in the argument x with type T, whose result is an Expr e1
+- make f available for use in e2
+- -> scope of x is f, the scope of f is e2
+
+#### Tyechecking Named Functions
+![[Pasted image 20261218173639.png]]
+- should always typecheck body then the let fun
+#### Evaluating Named Functions
+- delta can be used as an environment, mapping function names to their definitions
+- ![[Pasted image 20261218180159.png]]
+- with an application, evaluate the body with argument value substituted for the argument
+- ![[Pasted image 20261218180247.png]]
+Example:
+![[Pasted image 20261218180722.png]]
+
+#### Type Soundness
+(1)
+![[Pasted image 20261218182720.png]]
+- with **static scope**, when f is defined, x=1 binding is used so 1+3=4
+- with **dynamic scope**, when f is used, x=10 is used so 10+3=13
+
+(2) soundness is broken
+![[Pasted image 20261218182902.png]]
+- **dynamic scope** gives runtime error because type boolean is trying to be used in a function that takes in integer types
+
+# Lambda
+- is a First-class function, meaning Scala supports passing in functions into other functions as arguments
+
+#### Typechecking Lambda
+![[Pasted image 20261218184101.png]]
+**For intuitiveness**: e1 is the function (because of T1 -> T2), and e2 is the argument that you are passing into e1
+
+#### Evaluating Lambda
+![[Pasted image 20261218184444.png]]
+
+Can combine let fun with lambda:
+![[Pasted image 20261218184519.png]]
+
+
+
+at 35:49 

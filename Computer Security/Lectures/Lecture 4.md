@@ -79,7 +79,7 @@ tags:
 - caching occurs at each server
 
 ### DNS Caching
-- there would be too much traffic especially for Root and TLD servers so caching is import
+- there would be too much traffic especially for Root and TLD servers so caching is important
 - DNS servers cache records that are results of queries for a specified amount of time (Time-to-live, after that time they are dropped from cache)
 	- **shared hosting services** have very short TTLs because IP's changing often
 - a stale record will be seen by the server, then dropped in all the other servers, then tried again

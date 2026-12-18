@@ -1,15 +1,15 @@
 date: 24-09-2026
 time: 22:14
 topic: Abstract Syntax
-tags:
+tags: #syntax 
 
-**L-arith**
+### L-arith
 Used to illustrate concepts.
 e.g. 1 + 2 ---> 3
 
-**Concrete vs Abstract Syntax**
+### Concrete vs Abstract Syntax
 - **Concrete syntax** is used in front-end. It deals with strings eventually executing as a program. Specified through **context-free grammars**
-- **Abstract syntax** is used in middle and back-end. Essential constructs of program - *internal representation* of a program. Specified using Backus-Naur Form
+- **Abstract syntax** is used in middle and back-end. Essential constructs of program - *internal representation* of a program. Specified using **Backus-Naur Form**
 
 **Context-free Grammars**
 ![[Pasted image 20260928113003.png]]
@@ -22,6 +22,8 @@ Terminals/Tokens - TIMES , PLUS , ->, NUM
 - parentheses are not part of the rules but are used for readability
  ![[Pasted image 20260928113312.png]]
  ::= consists of
+ 
+"An Expression *e*, consists of either *e1 + e2*, or *e1 * e2*, or a *natural number n*"
 
 # Abstract Syntax Trees
 
@@ -41,6 +43,7 @@ class Num extends Expr {
 - can use abstract classes to define a base expression, which all expressions would use
 - ASTs creates a *class hierarchy*
 - we can define our binary node (is used to refer to a recursive node in BNF, where 2 subtrees - 2 child nodes - are referenced to)
+- **BINARY NODE**: a node with exactly two children
 ---
 ```
 class Plus extends Expr {
