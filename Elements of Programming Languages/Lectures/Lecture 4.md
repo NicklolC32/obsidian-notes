@@ -11,9 +11,9 @@ tags: #variables #scope #substitution #typechecking #evaluation
 
 # Operators
 - binary operators include, one in brackets is called unary
-- ![[Pasted image 20261218142523.png]]
+![[Pasted image 20261218142523.png]]
 - we can represent such operations using **schematic syntax**: e1 ⊕ e2 and rules:
-- ![[Pasted image 20261218142639.png]]
+![[Pasted image 20261218142639.png]]
 
 # Substitution
 ![[Pasted image 20261218142820.png]]
@@ -34,7 +34,7 @@ For understanding:
 
 **Example:**
 ![[Pasted image 20261218154746.png]]
-*x is bound in e2*
+*x of type e1 is bound in e2*
 
 ![[Pasted image 20261218154754.png]]
 let-binding lets us use x as an abbreviation as a part of another expression
@@ -50,7 +50,9 @@ let-binding lets us use x as an abbreviation as a part of another expression
  1. Free variables of a value n will have no variables at all so empty set
  2. Free variables of x will contain the set of x
  3. FV of e1 ⊕ e2 .... etc.
- 
+ y = 5
+ int x = 7
+ x = x + 7
  Examples: 
  ![[Pasted image 20261218160338.png]]
 for the middle one, according to the statement on the right, free variables for the middle statement will contain set of x,y,z. so x is also in it because it itself is being used as a free variable in the let statement. x is bound but is also free
