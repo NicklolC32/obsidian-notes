@@ -73,3 +73,4 @@ e match {
 
 #### 0-ary Variant Type
 - Scala provided Nothing as a type, where there are no associated values or expressions
+- it is the type with no values
